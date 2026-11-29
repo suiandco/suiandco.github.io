@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sui&Co.｜共用部の定期清掃・退去後クリーニング×エアコン清掃（神奈川・都内）</title>
-<meta name="description" content="神奈川・都内のマンション・アパート向け。共用部の定期清掃（ポリッシャー床洗浄）と、退去後ハウスクリーニング×エアコンクリーニングのセット対応。大手物件での継続実績、写真付き作業報告書。1棟・1件から無料見積り。">
+<meta name="description" content="神奈川・都内のマンション・アパート向け。共用部の定期清掃（ポリッシャー床洗浄）と、退去後ハウスクリーニング×エアコンクリーニングのセット対応。大手物件での施工実績、写真付き作業報告書。1棟・1件から無料見積り。">
 <style>
 :root{
   --navy:#15315c; --navy2:#1f4378; --gold:#c69a4c; --gold2:#b1842f;
@@ -49,6 +49,7 @@ header.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);bac
 .hero .logo{width:96px;height:96px;border-radius:50%;box-shadow:0 6px 24px rgba(0,0,0,.28);margin-bottom:22px}
 .hero h1{font-size:36px;line-height:1.42;font-weight:800;letter-spacing:.01em}
 .hero h1 .hl{color:#ffd673;position:relative}
+.hero h1 .ph{display:inline-block}
 .hero p.sub{margin:18px 0 26px;font-size:16.5px;color:#dbe5f3;max-width:660px}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffd673;font-size:13.5px;font-weight:700;letter-spacing:.1em;margin-bottom:16px;background:rgba(255,214,115,.12);border:1px solid rgba(255,214,115,.35);padding:7px 16px;border-radius:999px}
 .hero-eyebrow svg{width:16px;height:16px;flex-shrink:0}
@@ -114,6 +115,15 @@ header.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);bac
 .gallery figure{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 5px 16px rgba(21,49,92,.07)}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .gallery figcaption{font-size:13.5px;color:var(--navy);font-weight:700;padding:11px 15px}
+
+.ba-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:34px}
+.ba-grid figure{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 5px 16px rgba(21,49,92,.07)}
+.ba-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.ba-pair div{position:relative}
+.ba-pair img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ba-pair span{position:absolute;left:6px;top:6px;background:rgba(16,35,66,.82);color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:1px 8px;border-radius:999px}
+.ba-pair .after span{background:var(--gold2)}
+.ba-grid figcaption{font-size:13.5px;color:var(--navy);font-weight:700;padding:11px 15px}
 
 /* price */
 .price{background:var(--tint)}
@@ -198,6 +208,46 @@ textarea.form-input{resize:vertical;min-height:96px}
   body{padding-bottom:62px}
   .sticky{display:flex}
   .company dl{grid-template-columns:104px 1fr}
+
+  /* スマホ表示の調整 */
+  .wrap{padding:0 16px}
+  h2.sec{font-size:22px}
+  .sec-lead{text-align:left;margin-bottom:24px}
+  .nav .wrap{height:56px}
+  .nav .tel small{display:none}
+  .hero{padding:28px 0 36px}
+  .hero-eyebrow{font-size:12px;letter-spacing:.02em;padding:6px 12px;margin-bottom:14px}
+  .hero h1{font-size:clamp(22px,6.8vw,27px)}
+  .hero p.sub{font-size:14.5px;margin:14px 0 18px}
+  .badges{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
+  .badges span{font-size:11.5px;padding:7px 8px;gap:4px;border-radius:10px;line-height:1.5}
+  .badges svg{flex:none;width:13px;height:13px}
+  .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+  .profile-photo{width:132px;height:132px}
+  .check-item{font-size:14.5px;padding:13px 14px;gap:10px}
+  .reason{padding:20px 18px}
+  .reason .ic{width:44px;height:44px;margin-bottom:10px}
+  .reason .ic svg{width:24px;height:24px}
+  .ba-grid{grid-template-columns:1fr;gap:12px;margin-bottom:26px}
+  .gallery{grid-template-columns:1fr 1fr;gap:10px}
+  .gallery figcaption{font-size:12px;line-height:1.5;padding:8px 10px}
+  .price-card{padding:20px 12px}
+  .price-sub:first-child{margin-top:0}
+  .rate-table{table-layout:fixed;font-size:12px}
+  .rate-table th,.rate-table td{white-space:normal;padding:9px 3px}
+  .rate-table td.hh{text-align:center}
+  .rate-table .per{display:block;font-size:9.5px;font-weight:500}
+  .base-fee-row{flex-direction:column;gap:8px}
+  .base-fee-row .item{display:flex;justify-content:space-between;align-items:center;gap:10px;min-width:0;padding:12px 14px}
+  .base-fee-row .item .v{font-size:17px;margin-top:0;white-space:nowrap}
+  .faq summary{padding:15px 14px;gap:10px;font-size:14.5px}
+  .faq .a{padding:0 16px 16px}
+  .company dl{grid-template-columns:96px 1fr}
+  .company dt{font-size:13px;padding:13px 10px}
+  .company dd{font-size:14px;padding:13px 14px}
+  .final h2.sec{font-size:20px}
+  .form-card{padding:24px 18px}
+  .form-input{font-size:16px}
 }
 </style>
 </head>
@@ -216,10 +266,10 @@ textarea.form-input{resize:vertical;min-height:96px}
 <section class="hero">
   <div class="wrap">
     <div class="hero-eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6z"/></svg>元航空自衛官が対応｜時間厳守・報告徹底</div>
-    <h1>共用部の定期清掃から、<br>退去後の<span class="hl">クリーニング＋エアコン</span>まで。</h1>
+    <h1><span class="ph">共用部の定期清掃から、</span><br><span class="ph">退去後の<span class="hl">クリーニング</span></span><span class="ph"><span class="hl">＋エアコン</span>まで。</span></h1>
     <p class="sub">神奈川・都内のマンション・アパートを対象に、<b style="color:#fff">共用部の定期清掃</b>と、<b style="color:#fff">退去後ハウスクリーニング×エアコンクリーニング</b>をワンストップでご依頼いただけます。写真付き報告書で、清掃品質がしっかり伝わります。</p>
     <div class="badges">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>大手賃貸物件 継続実績</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>大手賃貸物件の施工実績</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>写真付き作業報告書</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>最短即日 無料見積</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#ffd673" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>急なスポットも即日対応</span>
@@ -283,8 +333,8 @@ textarea.form-input{resize:vertical;min-height:96px}
       </div>
       <div class="reason">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></div>
-        <div class="no">REASON 02</div><h3>大手物件での継続実績</h3>
-        <p>大手の賃貸マンション共用部 定期清掃を継続施工中。確かな技術と段取りで、安定した仕上がりをお約束します。</p>
+        <div class="no">REASON 02</div><h3>大手物件での施工実績</h3>
+        <p>大手の賃貸マンション共用部の定期清掃を担当した経験があります。確かな技術と段取りで、安定した仕上がりをお約束します。</p>
       </div>
       <div class="reason">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
@@ -323,7 +373,18 @@ textarea.form-input{resize:vertical;min-height:96px}
 
 <section>
   <div class="wrap">
-    <div class="center"><span class="eyebrow">WORKS</span><h2 class="sec">施工事例</h2><p class="sec-lead">神奈川・都内の現場での、実際の作業の様子と仕上がりです。</p></div>
+    <div class="center"><span class="eyebrow">WORKS</span><h2 class="sec">施工事例</h2><p class="sec-lead">実際の現場の施工前後と作業の様子です。</p></div>
+    <div class="ba-grid">
+      <figure><div class="ba-pair"><div><img src="images/path_before.jpg" alt="通路のコケ落とし（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/path_after.jpg" alt="通路のコケ落とし（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>通路のコケ落とし</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/wall_before.jpg" alt="共用部の腰壁 高圧洗浄（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/wall_after.jpg" alt="共用部の腰壁 高圧洗浄（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>共用部の腰壁 高圧洗浄</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/tile_before.jpg" alt="ベランダタイルの洗浄（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/tile_after.jpg" alt="ベランダタイルの洗浄（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>ベランダタイルの洗浄</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/balcony_before.jpg" alt="ベランダ内側の壁 高圧洗浄（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/balcony_after.jpg" alt="ベランダ内側の壁 高圧洗浄（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>ベランダ内側の壁 高圧洗浄</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/parking_before.jpg" alt="駐車場の高圧洗浄（戸建て）（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/parking_after.jpg" alt="駐車場の高圧洗浄（戸建て）（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>駐車場の高圧洗浄（戸建て）</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/doma_before.jpg" alt="ゴミ置場の土間洗浄（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/doma_after.jpg" alt="ゴミ置場の土間洗浄（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>ゴミ置場の土間洗浄</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/ac-outlet_before.jpg" alt="エアコン送風口の黒カビ（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/ac-outlet_after.jpg" alt="エアコン送風口の黒カビ（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>エアコン送風口の黒カビ</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/ac-filter_before.jpg" alt="エアコンのフィルター（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/ac-filter_after.jpg" alt="エアコンのフィルター（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>エアコンのフィルター</figcaption></figure>
+      <figure><div class="ba-pair"><div><img src="images/ac-louver_before.jpg" alt="エアコンのルーバー黒カビ（施工前）" loading="lazy"><span>BEFORE</span></div><div class="after"><img src="images/ac-louver_after.jpg" alt="エアコンのルーバー黒カビ（施工後）" loading="lazy"><span>AFTER</span></div></div><figcaption>エアコンのルーバー黒カビ</figcaption></figure>
+    </div>
     <div class="gallery">
       <figure><img src="images/g1.jpg" alt="共用廊下の床洗浄（作業中）" loading="lazy"><figcaption>共用廊下の床洗浄</figcaption></figure>
       <figure><img src="images/g2.jpg" alt="共用廊下のポリッシャー洗浄" loading="lazy"><figcaption>共用廊下 ポリッシャー洗浄</figcaption></figure>
@@ -342,10 +403,10 @@ textarea.form-input{resize:vertical;min-height:96px}
       <div class="price-sub">日常巡回清掃<small>ゴミ出し・拭き上げなどの定期巡回。世帯数タイプ別・月の回数が多いほど1回あたりが割安に。</small></div>
       <div class="rate-table-wrap">
         <table class="rate-table">
-          <thead><tr><th>世帯数タイプ</th><th>月1回</th><th>月2回（1回あたり）</th><th>月4回（1回あたり）</th></tr></thead>
+          <thead><tr><th>世帯数タイプ</th><th>月1回</th><th>月2回<span class="per">（1回あたり）</span></th><th>月4回<span class="per">（1回あたり）</span></th></tr></thead>
           <tbody>
-            <tr><td class="hh">4〜6世帯タイプ</td><td>4,000円〜</td><td>3,500円〜</td><td>2,500円〜</td></tr>
-            <tr><td class="hh">8〜10世帯タイプ</td><td>6,000円〜</td><td>5,000円〜</td><td>4,000円〜</td></tr>
+            <tr><td class="hh">4〜6<wbr>世帯</td><td>4,000円〜</td><td>3,500円〜</td><td>2,500円〜</td></tr>
+            <tr><td class="hh">8〜10<wbr>世帯</td><td>6,000円〜</td><td>5,000円〜</td><td>4,000円〜</td></tr>
           </tbody>
         </table>
       </div>
